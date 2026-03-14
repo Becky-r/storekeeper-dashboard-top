@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   generator: 'Sabih software design company',
 }
 
+
 export default function RootLayout({
   children,
 }: Readonly<{
